@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng điều khiển học tập</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="Logo">
+            <h2>learnHub</h2>
+        </div>
+    <div class="user-info">
+            <p>Sinh Viên: <b>Nguyễn Văn Mạnh</b></p>
+            <p>MSSV: <span id="txt-mssv">251CTT040_07</span></p>
+        </div>
+    </div>
+
+    <div class="wrapper">
+
+        <div class="sidebar">
+            <ul class="nav-menu">
+                <li><a href="#" class="menu-btn current">Dashboard</a></li>
+                <li><a href="#" class="menu-btn">Môn Học</a></li>
+                <li><a href="#" class="Menu-btn">Bài tập</a></li>
+                <li><a href="#" class="menu-btn">Kết quả học tập</a></li>
+                <li><a href="#" class="menu-btn">Tài khoản</a></li>
+            </ul>
+        </div>
+
+        <div class="main-body">
+            <div class="chao-mung">
+        <h3>Xin chào, Nguyễn Văn Mạnh</h3>
+        <p>Hệ thống quản lý tiến độ học tập cá nhân</p>
+    </div>
+
+    <div class="layout-chia-khoi">
+
+        <div class="khoi-trai">
+            <p class="tieu-de-khoi">Danh sách môn học</p>
+            <div class="khung-ds-mon" id="vung-chua-grid">
+
+                <div class="the-mon">
+                <div class="anh-mon bg1">HTML/CSS</div>
+                <div class="noi-dung-mon">
+                    <h4>HTML/CSS</h4>
+                    <p>Tiến độ: <span class="phan-tram">90%</span></p>
+                    <button class="nut-xem" onclick="clickXemMon('HTML/CSS','90')">Xem</button>
+                    </div>
+            </div>
+            <div class="anh-mon bg2">JavaScipt</div>
+            <div class="noi-dung-mon">
+                <h4>JavaScipt</h4>
+                <p>Tiến độ: <span class="phan-tram">80</span></p>
+                <button  class="nut-xem" onclick="clickXemMon('JavaScript','80')">Xem</button>
+                </div>
+            </div>
+            <div class="anh-mon bg3">PHP</div>
+            <div class="noi-dung-mon">
+                <h4>PHP</h4>
+                <p>Tiến độ: <span class="phan tram">75</span></p>
+                <button class="nut-xem" onclick="clickXemMon('PHP','75')">Xem</button>
+                </div>
+            </div>
+            <div class="anh-mon bg4"></div>
+            <div class="noi-dung-mon">
+                <h4>MySQL</h4>
+                <p>Tiến độ: <span class="phan tram">85</span></p>
+                <button class="nut-xem" onclick="clickXemMon('MySQL','85')">Xem</button>
+                </div>
+            </div>
+            <div class="anh-mon bg5"></div>
+            <div class="noi-dung-mon">
+                <h4>Laravel</h4>
+                <p>Tiến độ: <span class="phan tram">60</span></p>
+                <button class="nut-xem" onclick="clicXemMon('laravel','60')">Xem</button>
+                </div>
+        </div>
+        <div class="anh-mon bg6"></div>
+        <div class="noi-dung-mon">
+            <h4>AI cơ bản</h4>
+            <p>Tiến độ: <span class="phan tram">70</span></p>
+            <button class="nut-xem" onclick="clickXemMon('AI cơ bản',70')">Xem</button>
+        </div>
+    </div>
+</div>
+
+<p class="tieu-de-khoi">Thông tin học tập</p>
+<div class="khung-thong-ke">
+    <div class="o-thong-ke">
+        <span>Số môn học</span>
+        <h2>6</h2>
+    </div>
+    <div class="o-thong-ke">
+        <span>Số bài tập</span>
+        <h2>24</h2>
+    </div>
+    <div class="o-thong-ke">
+        <span>Điểm trung bình</span>
+        <h2>8.2</h2>
+    </div>
+    <div class="o-thong-ke">
+        <span>Tín chir tích luỹ</span>
+        <h2>18</h2>
+    </div>
+</div>
+</div>
+<div class="khoi-phai">
+    <div class="hp-hien-thi">
+        <h4>MOON HỌC ĐANG CHỌN</h4>
+        <hr>
+        <p>Tên môn học: <span id="txt-ten-mon">Chưa chọn</span></p>
+        <p>Tiến độ học: <span id="txt-tien-do">0%</span></p>
+    </div>
+</div>
+</div>
+</main>
+</div>
+<div class="footer">
+</p>Mã sinh viên: 251CTT040_MANH | HỌ VÀ TÊN: NGUYỄN VĂN MẠNH | NGÀY SINH: 23/05/2007 | NGÀY THI: 08/06/2026</P>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
